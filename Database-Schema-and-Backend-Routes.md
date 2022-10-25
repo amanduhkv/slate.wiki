@@ -1,0 +1,1 @@
+![slate-dbdiagram](https://drive.google.com/uc?export=view&id=141iZTNiytfLbftuHwBeFxl28DWxmg5k_)
