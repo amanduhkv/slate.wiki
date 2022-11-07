@@ -1,5 +1,5 @@
 # Database Schema
-![slate-dbdiagram](https://drive.google.com/uc?export=view&id=141iZTNiytfLbftuHwBeFxl28DWxmg5k_)
+![slate-dbdiagram](https://drive.google.com/uc?export=view&id=13W7uqJP_JPuIz6_YL4ubV7s76f29pmHS)
 
 # Backend Routes
 ## Users
